@@ -95,7 +95,11 @@ const t = translations[locale] ?? translations.en;
     </div>
     <div class="footer-section">
       <h3>{t.nav.visit}</h3>
-      <p>{t.footer.hours}</p>
+      {t.footer.hours && (
+        t.footer.hours.split('\n').map((line) => (
+          <p>{line}</p>
+        ))
+      )}
       <p>{t.visit.weatherNote}</p>
     </div>
     <div class="footer-section">

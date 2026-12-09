@@ -65,7 +65,7 @@ export const translations = {
     visit: {
       title: 'Visit Information',
       openingHeading: 'Opening Hours',
-      openingDetails: 'Every day: 10:00–16:00\nNovember: 10:00–16:00\nDecember: 10:00–16:00\n31 December–9 January 2027: 10:00–15:00\n10 January–10 February 2027: Closed',
+      openingDetails: 'December: 10:00–15:00\n31 December–9 January 2027: 10:00–15:00\n11 January–11 February 2027: Closed',
       weatherNote: 'Note: Visits are not possible in bad weather, including heavy rain or snow.',
       admissionHeading: 'Admission',
       admissionDetails: [
@@ -143,7 +143,7 @@ export const translations = {
     },
     footer: {
       copyright: 'All rights reserved.',
-      hours: 'Every day: 10:00–16:00',
+      hours: 'December: 10:00–15:00\n31 December–9 January 2027: 10:00–15:00\n11 January–11 February 2027: Closed',
       contact: 'Contact',
     },
   },
@@ -201,7 +201,7 @@ export const translations = {
     visit: {
       title: 'Informations pratiques',
       openingHeading: 'Horaires',
-      openingDetails: 'Tous les jours : 10 h–16 h\nNovembre : 10 h–16 h\nDécembre : 10 h–16 h\nDu 31 décembre au 9 janvier 2027 : 10 h–15 h\nDu 10 janvier au 10 février 2027 : tour fermée',
+      openingDetails: 'Décembre : 10 h–15 h\nDu 31 décembre au 9 janvier 2027 : 10 h–15 h\nDu 11 janvier au 11 février 2027 : tour fermée',
       weatherNote: 'Remarque : la visite est impossible en cas de mauvais temps, notamment de fortes pluies ou de neige.',
       admissionHeading: 'Billets',
       admissionDetails: [
@@ -279,7 +279,7 @@ export const translations = {
     },
     footer: {
       copyright: 'Tous droits réservés.',
-      hours: 'Tous les jours : 10 h–16 h',
+      hours: 'Décembre : 10 h–15 h\nDu 31 décembre au 9 janvier 2027 : 10 h–15 h\nDu 11 janvier au 11 février 2027 : tour fermée',
       contact: 'Contact',
     },
   },
@@ -337,7 +337,7 @@ export const translations = {
     visit: {
       title: 'Besucherinformationen',
       openingHeading: 'Öffnungszeiten',
-      openingDetails: 'Täglich: 10:00–16:00 Uhr\nNovember: 10:00–16:00 Uhr\nDezember: 10:00–16:00 Uhr\n31. Dezember–9. Januar 2027: 10:00–15:00 Uhr\n10. Januar–10. Februar 2027: Turm geschlossen',
+      openingDetails: 'Dezember: 10:00–15:00 Uhr\n31. Dezember–9. Januar 2027: 10:00–15:00 Uhr\n11. Januar–11. Februar 2027: Turm geschlossen',
       weatherNote: 'Hinweis: Bei schlechtem Wetter, insbesondere starkem Regen oder Schnee, ist kein Besuch möglich.',
       admissionHeading: 'Eintritt',
       admissionDetails: [
@@ -415,7 +415,7 @@ export const translations = {
     },
     footer: {
       copyright: 'Alle Rechte vorbehalten.',
-      hours: 'Täglich: 10:00–16:00 Uhr',
+      hours: 'Dezember: 10:00–15:00 Uhr\n31. Dezember–9. Januar 2027: 10:00–15:00 Uhr\n11. Januar–11. Februar 2027: Turm geschlossen',
       contact: 'Kontakt',
     },
   },
@@ -473,7 +473,7 @@ export const translations = {
     visit: {
       title: 'Informacije za posetu',
       openingHeading: 'Radno vreme',
-      openingDetails: 'Svakog dana: 10–16 č\nNovembar: 10–16 č\nDecembar: 10–16 č\n31.12–09.01.2027: 10–15 č\n10.01–10.02.2027: kula neće raditi',
+      openingDetails: 'Decembar: 10–15 č\n31.12–09.01.2027: 10–15 č\n11.01–11.02.2027: kula neće raditi',
       weatherNote: 'Napomena: U slučaju loših vremenskih prilika (jaka kiša, sneg), poseta nije moguća.',
       admissionHeading: 'Ulaznice',
       admissionDetails: [
@@ -551,7 +551,7 @@ export const translations = {
     },
     footer: {
       copyright: 'Sva prava zadržana.',
-      hours: 'Svakog dana: 10–16 č',
+      hours: 'Decembar: 10–15 č\n31.12–09.01.2027: 10–15 č\n11.01–11.02.2027: kula neće raditi',
       contact: 'Kontakt',
     },
   },
@@ -609,7 +609,7 @@ export const translations = {
     visit: {
       title: 'Информация для посетителей',
       openingHeading: 'Часы работы',
-      openingDetails: 'Ежедневно: 10:00–16:00\nНоябрь: 10:00–16:00\nДекабрь: 10:00–16:00\n31 декабря–9 января 2027: 10:00–15:00\n10 января–10 февраля 2027: башня закрыта',
+      openingDetails: 'Декабрь: 10:00–15:00\n31 декабря–9 января 2027: 10:00–15:00\n11 января–11 февраля 2027: башня закрыта',
       weatherNote: 'Примечание: посещение невозможно при плохой погоде, например во время сильного дождя или снегопада.',
       admissionHeading: 'Входной билет',
       admissionDetails: [
@@ -687,7 +687,7 @@ export const translations = {
     },
     footer: {
       copyright: 'Все права защищены.',
-      hours: 'Ежедневно: 10:00–16:00',
+      hours: 'Декабрь: 10:00–15:00\n31 декабря–9 января 2027: 10:00–15:00\n11 января–11 февраля 2027: башня закрыта',
       contact: 'Контакты',
     },
   },
@@ -745,7 +745,7 @@ export const translations = {
     visit: {
       title: 'Ziyaret bilgileri',
       openingHeading: 'Çalışma saatleri',
-      openingDetails: 'Her gün: 10:00–16:00\nKasım: 10:00–16:00\nAralık: 10:00–16:00\n31 Aralık–9 Ocak 2027: 10:00–15:00\n10 Ocak–10 Şubat 2027: Kule kapalıdır',
+      openingDetails: 'Aralık: 10:00–15:00\n31 Aralık–9 Ocak 2027: 10:00–15:00\n11 Ocak–11 Şubat 2027: Kule kapalıdır',
       weatherNote: 'Not: Şiddetli yağmur veya kar gibi kötü hava koşullarında ziyaret mümkün değildir.',
       admissionHeading: 'Giriş ücretleri',
       admissionDetails: [
@@ -823,7 +823,7 @@ export const translations = {
     },
     footer: {
       copyright: 'Tüm hakları saklıdır.',
-      hours: 'Her gün: 10:00–16:00',
+      hours: 'Aralık: 10:00–15:00\n31 Aralık–9 Ocak 2027: 10:00–15:00\n11 Ocak–11 Şubat 2027: Kule kapalıdır',
       contact: 'İletişim',
     },
   },
@@ -881,7 +881,7 @@ export const translations = {
     visit: {
       title: '参观信息',
       openingHeading: '开放时间',
-      openingDetails: '每日：10:00–16:00\n11月：10:00–16:00\n12月：10:00–16:00\n12月31日–2027年1月9日：10:00–15:00\n2027年1月10日–2月10日：塔楼关闭',
+      openingDetails: '12月：10:00–15:00\n12月31日–2027年1月9日：10:00–15:00\n2027年1月11日–2月11日：塔楼关闭',
       weatherNote: '注意：遇到恶劣天气（如大雨或降雪）时无法参观。',
       admissionHeading: '门票',
       admissionDetails: [
@@ -959,7 +959,7 @@ export const translations = {
     },
     footer: {
       copyright: '版权所有。',
-      hours: '每日：10:00–16:00',
+      hours: '12月：10:00–15:00\n12月31日–2027年1月9日：10:00–15:00\n2027年1月11日–2月11日：塔楼关闭',
       contact: '联系',
     },
   },
