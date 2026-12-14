@@ -77,6 +77,11 @@ const googleMapsUrl = 'https://www.google.com/maps/search/?api=1&query=Millenniu
       white-space: pre-line;
     }
 
+    .closure-notice {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
     .price-list li {
       display: flex;
       justify-content: space-between;
@@ -107,6 +112,7 @@ const googleMapsUrl = 'https://www.google.com/maps/search/?api=1&query=Millenniu
       <div class="info-card">
         <h3>{t.visit.openingHeading}</h3>
         <p class="opening-details">{t.visit.openingDetails}</p>
+        <p class="closure-notice">{t.visit.closureNotice}</p>
         <p>{t.visit.weatherNote}</p>
       </div>
 
@@ -168,5 +174,7 @@ const googleMapsUrl = 'https://www.google.com/maps/search/?api=1&query=Millenniu
 
     <h2>{t.visit.openingHeading}</h2>
     <p class="opening-details">{t.visit.openingDetails}</p>
+    <p class="closure-notice">{t.visit.closureNotice}</p>
+    <p>{t.visit.weatherNote}</p>
   </div>
 </Layout>

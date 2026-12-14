@@ -40,6 +40,11 @@ const t = translations[locale] ?? translations.en;
     margin-bottom: 0.5rem;
   }
 
+  .footer-section .footer-closure-notice {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+
   .footer-section a:hover {
     color: var(--primary-color);
   }
@@ -96,8 +101,10 @@ const t = translations[locale] ?? translations.en;
     <div class="footer-section">
       <h3>{t.nav.visit}</h3>
       {t.footer.hours && (
-        t.footer.hours.split('\n').map((line) => (
-          <p>{line}</p>
+        t.footer.hours.split('\n').map((line, index, lines) => (
+          index === lines.length - 1
+            ? <p class="footer-closure-notice">{line}</p>
+            : <p>{line}</p>
         ))
       )}
       <p>{t.visit.weatherNote}</p>
